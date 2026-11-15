@@ -168,6 +168,15 @@ teams:
       - title: instagram
         url: http://instagram.com/clubvontrapp
 
+  - name: Chopped Uncs
+    icon: fa-person-cane
+    description: |
+      </p>
+          Chopped Uncs (aka Pretty Thistle) are Martin James & John McInnes from the Glasgow Improv Theatre. Both alumni of the Upright Citizen Brigade Theatre in Los Angeles, but crucially: two uncles from Glasgow. They regularly perform and teach at international festivals including New York, Berlin, and Iceland.
+      </p>
+    socials: 
+      - title: instagram
+        url: http://instagram.com/choppeduncsimprov
 former-teams:
   - name: Spread
     icon: fa-newspaper
